@@ -1,0 +1,11 @@
+Package: com.youlyplus.tidal
+Name: YouLyPlus for TIDAL
+Depends: firmware (>= 15.0)
+Version: 4.3.0
+Architecture: iphoneos-arm
+Description: Apple Music-style synced lyrics for TIDAL iOS. Fetches lyrics from LyricsPlus, LRCLIB, and Radiant sources when TIDAL doesn't have them. Includes translation and romanization support.
+Maintainer: YouLyPlus
+Author: YouLyPlus
+Section: Tweaks
+Priority: optional
+Tag: purpose::extension, role::enduser
